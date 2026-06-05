@@ -5,146 +5,241 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Melina Asadi, PhD — Pricing & Revenue Optimization</title>
 <meta name="description" content="Melina Asadi, PhD in Decision Sciences — pricing strategy, revenue management, and data science. Turning pricing theory into production tools that recover measurable margin.">
+<meta name="author" content="Melina Asadi">
+<meta name="theme-color" content="#d97706">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<!-- Link preview cards (LinkedIn / WhatsApp / Slack / X) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://melinaasadi.github.io/">
+<meta property="og:title" content="Dr. Melina Asadi — Pricing & Revenue Optimization">
+<meta property="og:description" content="Data Scientist specialized in pricing and revenue management. PhD, Decision Sciences (HEC Montréal). I turn pricing theory into production tools that recover measurable margin.">
+<meta property="og:image" content="https://melinaasadi.github.io/photo.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dr. Melina Asadi — Pricing & Revenue Optimization">
+<meta name="twitter:description" content="Data Scientist specialized in pricing and revenue management. PhD, Decision Sciences (HEC Montréal).">
+<meta name="twitter:image" content="https://melinaasadi.github.io/photo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0d1117;
-    --bg-card: #161b22;
-    --bg-card-hover: #1c2430;
-    --text: #e6edf3;
-    --text-dim: #9aa7b3;
-    --accent: #4da3ff;
-    --accent-soft: rgba(77, 163, 255, 0.12);
-    --gold: #e3b341;
-    --border: #2d333b;
-    --radius: 12px;
+    --bg: #ffffff;
+    --bg-alt: #fdf6ec;
+    --ink: #1f1c17;
+    --ink-soft: #5f5a52;
+    --gold: #f59e0b;
+    --gold-deep: #d97706;
+    --gold-pale: #fde8c4;
+    --white: #ffffff;
+    --line: #eee5d6;
+    --serif: "Playfair Display", Georgia, serif;
+    --sans: "Inter", "Segoe UI", system-ui, sans-serif;
+    --shadow: 0 2px 24px rgba(31, 28, 23, 0.06);
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-    line-height: 1.65;
-  }
-  .container { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.7; font-size: 16px; }
+  .container { max-width: 1020px; margin: 0 auto; padding: 0 28px; }
 
   /* ---------- NAV ---------- */
   nav {
     position: sticky; top: 0; z-index: 100;
-    background: rgba(13, 17, 23, 0.92);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
   }
-  nav .container {
-    display: flex; align-items: center; justify-content: space-between;
-    height: 58px;
-  }
-  nav .brand { font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: 0.3px; }
-  nav .brand span { color: var(--accent); }
-  nav ul { display: flex; gap: 26px; list-style: none; }
-  nav a { color: var(--text-dim); text-decoration: none; font-size: 0.92rem; transition: color 0.2s; }
-  nav a:hover { color: var(--accent); }
+  nav .container { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  nav .brand { font-family: var(--serif); font-weight: 700; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
+  nav .brand span { color: var(--gold); }
+  nav ul { display: flex; gap: 30px; list-style: none; }
+  nav a { color: var(--ink-soft); text-decoration: none; font-size: 0.88rem; font-weight: 500; letter-spacing: 0.4px; text-transform: uppercase; transition: color 0.2s; }
+  nav a:hover { color: var(--gold-deep); }
 
   /* ---------- HERO ---------- */
-  header.hero { padding: 80px 0 70px; }
+  header.hero { padding: 88px 0 76px; }
+  .hero-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 56px; align-items: center; }
   .hero .eyebrow {
-    color: var(--accent); font-size: 0.95rem; font-weight: 600;
-    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 14px;
+    color: var(--gold-deep); font-size: 0.8rem; font-weight: 600;
+    letter-spacing: 3px; text-transform: uppercase; margin-bottom: 18px;
   }
   .hero h1.name {
-    font-size: clamp(3rem, 7vw, 4.6rem); line-height: 1.05;
-    margin-bottom: 10px; letter-spacing: -1px;
+    font-family: var(--serif); font-size: clamp(2rem, 4.2vw, 3.1rem);
+    line-height: 1.06; font-weight: 700; margin-bottom: 14px; letter-spacing: -0.5px;
+    white-space: nowrap;
   }
-  .hero h1.name span { color: var(--accent); }
+  @media (max-width: 480px) { .hero h1.name { white-space: normal; } }
+  .hero h1.name span { color: var(--ink); font-style: italic; }
   .hero .title-line {
-    font-size: clamp(1.1rem, 2.4vw, 1.45rem); font-weight: 700;
-    color: var(--gold); margin-bottom: 22px; letter-spacing: 0.3px;
+    font-size: clamp(0.95rem, 2vw, 1.1rem); font-weight: 600; color: var(--ink-soft);
+    letter-spacing: 0.6px; margin-bottom: 26px; text-transform: uppercase;
   }
-  .hero h2.pitch { font-size: clamp(1.4rem, 3.2vw, 2rem); line-height: 1.25; margin-bottom: 18px; font-weight: 700; }
-  .hero h2.pitch em { font-style: normal; color: var(--accent); }
-  .hero p.lede {
-    font-size: 1.15rem; color: var(--text-dim); max-width: 680px; margin-bottom: 30px;
+  .hero h2.pitch {
+    font-family: var(--serif); font-weight: 500; font-style: italic;
+    font-size: clamp(1.25rem, 2.8vw, 1.6rem); line-height: 1.4;
+    color: var(--ink); margin-bottom: 18px;
   }
+  .hero h2.pitch em { font-style: italic; color: var(--gold-deep); }
+  .hero p.lede { font-size: 1.02rem; color: var(--ink-soft); max-width: 560px; margin-bottom: 34px; }
   .hero .links { display: flex; flex-wrap: wrap; gap: 12px; }
   .btn {
-    display: inline-block; padding: 10px 20px; border-radius: 8px;
-    text-decoration: none; font-size: 0.95rem; font-weight: 600;
-    transition: transform 0.15s, background 0.2s;
+    display: inline-block; padding: 12px 26px; border-radius: 2px;
+    text-decoration: none; font-size: 0.86rem; font-weight: 600;
+    letter-spacing: 1.2px; text-transform: uppercase;
+    transition: all 0.2s;
   }
-  .btn:hover { transform: translateY(-2px); }
-  .btn-primary { background: var(--accent); color: #0d1117; }
-  .btn-ghost { border: 1px solid var(--border); color: var(--text); }
-  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+  .btn-primary { background: var(--ink); color: var(--bg); border: 1px solid var(--ink); }
+  .btn-primary:hover { background: var(--gold-deep); border-color: var(--gold-deep); }
+  .btn-ghost { border: 1px solid var(--line); color: var(--ink); background: transparent; }
+  .btn-ghost:hover { border-color: var(--gold); color: var(--gold-deep); }
+
+  /* portrait */
+  .portrait-wrap { display: flex; justify-content: center; }
+  .portrait {
+    width: 290px; height: 290px; border-radius: 50%;
+    object-fit: cover; display: block;
+    border: 4px solid var(--white);
+    outline: 1px solid var(--gold);
+    outline-offset: 10px;
+    box-shadow: 0 18px 50px rgba(33, 29, 24, 0.18);
+  }
+  .portrait-fallback {
+    width: 290px; height: 290px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-pale), var(--bg-alt));
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--serif); font-size: 5rem; color: var(--gold-deep);
+    border: 4px solid var(--white);
+    outline: 1px solid var(--gold); outline-offset: 10px;
+    box-shadow: 0 18px 50px rgba(33, 29, 24, 0.12);
+  }
 
   /* ---------- SECTIONS ---------- */
-  section { padding: 56px 0; border-top: 1px solid var(--border); }
-  h2.section-title { font-size: 1.6rem; margin-bottom: 8px; }
-  p.section-sub { color: var(--text-dim); margin-bottom: 34px; max-width: 640px; }
-  h2.section-title::before { content: "// "; color: var(--accent); font-weight: 400; }
+  section { padding: 72px 0; }
+  section.alt { background: var(--bg-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .sec-eyebrow {
+    color: var(--gold-deep); font-size: 0.78rem; font-weight: 600;
+    letter-spacing: 3px; text-transform: uppercase; margin-bottom: 10px;
+  }
+  h2.section-title { font-family: var(--serif); font-size: 2.1rem; font-weight: 600; margin-bottom: 10px; }
+  p.section-sub { color: var(--ink-soft); margin-bottom: 40px; max-width: 620px; }
+
+  /* ---------- ABOUT ---------- */
+  .about-text { font-size: 1.08rem; color: var(--ink-soft); max-width: 740px; }
+  .about-text p { margin-bottom: 16px; }
+  .about-text p:first-child::first-letter {
+    font-family: var(--serif); font-size: 3.2rem; font-weight: 700;
+    color: var(--gold-deep); float: left; line-height: 0.85;
+    padding-right: 10px; padding-top: 4px;
+  }
+  .about-text strong { color: var(--ink); font-weight: 600; }
+
+  /* ---------- PROJECTS ---------- */
+  .proj-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 26px; }
+  .proj {
+    background: var(--white); border: 1px solid var(--line);
+    border-top: 3px solid var(--gold);
+    padding: 34px 32px; box-shadow: var(--shadow);
+  }
+  .proj h3.proj-name { font-family: var(--serif); font-size: 1.45rem; font-weight: 600; margin-bottom: 12px; }
+  .proj .proj-co {
+    color: var(--gold-deep); font-size: 0.78rem; font-weight: 700;
+    letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 8px;
+  }
+  .proj .proj-role { color: var(--ink-soft); font-style: italic; font-size: 0.93rem; margin-bottom: 18px; }
+  .proj ul { list-style: none; }
+  .proj li { color: var(--ink-soft); font-size: 0.93rem; padding-left: 20px; position: relative; margin-bottom: 8px; }
+  .proj li::before { content: "—"; color: var(--gold); position: absolute; left: 0; }
+  .case-row { margin-bottom: 14px; }
+  .case-row:last-child { margin-bottom: 0; }
+  .case-label {
+    display: block; color: var(--gold-deep); font-size: 0.72rem; font-weight: 700;
+    letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 3px;
+  }
+  .case-row p { color: var(--ink-soft); font-size: 0.93rem; margin: 0; }
+  .case-row.impact p { color: var(--ink); font-weight: 500; }
+  @media (max-width: 900px) { .proj-grid { grid-template-columns: 1fr; } }
 
   /* ---------- IMPACT CARDS ---------- */
-  .impact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+  .impact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 20px; }
   .card {
-    background: var(--bg-card); border: 1px solid var(--border);
-    border-radius: var(--radius); padding: 26px; transition: background 0.2s, border-color 0.2s;
+    background: var(--white); border: 1px solid var(--line);
+    border-top: 3px solid var(--gold);
+    padding: 32px 28px; box-shadow: var(--shadow);
+    transition: transform 0.2s, box-shadow 0.2s;
   }
-  .card:hover { background: var(--bg-card-hover); border-color: var(--accent); }
-  .card .big { font-size: 2rem; font-weight: 800; color: var(--gold); margin-bottom: 6px; }
-  .card h3 { font-size: 1.05rem; margin-bottom: 8px; }
-  .card p { color: var(--text-dim); font-size: 0.93rem; }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 12px 38px rgba(33,29,24,0.12); }
+  .card .big { font-family: var(--serif); font-size: 2rem; font-weight: 700; color: var(--gold-deep); margin-bottom: 8px; }
+  .card h3 { font-size: 1.02rem; margin-bottom: 10px; font-weight: 600; }
+  .card p { color: var(--ink-soft); font-size: 0.92rem; }
 
   /* ---------- EXPERIENCE ---------- */
-  .timeline { border-left: 2px solid var(--border); margin-left: 8px; padding-left: 30px; }
-  .tl-item { position: relative; padding-bottom: 38px; }
+  .timeline { border-left: 1px solid var(--gold); margin-left: 8px; padding-left: 36px; }
+  .tl-item { position: relative; padding-bottom: 44px; }
   .tl-item:last-child { padding-bottom: 0; }
   .tl-item::before {
-    content: ""; position: absolute; left: -37px; top: 6px;
-    width: 12px; height: 12px; border-radius: 50%;
-    background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft);
+    content: ""; position: absolute; left: -42px; top: 8px;
+    width: 11px; height: 11px; border-radius: 50%;
+    background: var(--gold); box-shadow: 0 0 0 5px var(--gold-pale);
   }
-  .tl-item .when { color: var(--accent); font-size: 0.85rem; font-weight: 600; letter-spacing: 1px; }
-  .tl-item h3 { font-size: 1.15rem; margin: 4px 0 2px; }
-  .tl-item .where { color: var(--text-dim); font-style: italic; font-size: 0.95rem; margin-bottom: 10px; }
+  .tl-item .when { color: var(--gold-deep); font-size: 0.78rem; font-weight: 600; letter-spacing: 2px; }
+  .tl-item h3 { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; margin: 6px 0 2px; }
+  .tl-item .where { color: var(--ink-soft); font-style: italic; font-size: 0.95rem; margin-bottom: 12px; }
   .tl-item ul { list-style: none; }
-  .tl-item li { color: var(--text-dim); font-size: 0.95rem; padding-left: 18px; position: relative; margin-bottom: 6px; }
-  .tl-item li::before { content: "▸"; color: var(--accent); position: absolute; left: 0; }
-  .tl-item li strong { color: var(--text); }
+  .tl-item li { color: var(--ink-soft); font-size: 0.95rem; padding-left: 20px; position: relative; margin-bottom: 7px; }
+  .tl-item li::before { content: "—"; color: var(--gold); position: absolute; left: 0; }
+  .tl-item li strong { color: var(--ink); font-weight: 600; }
 
   /* ---------- PUBLICATIONS ---------- */
-  .pub { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px 26px; margin-bottom: 16px; }
-  .pub .status { display: inline-block; font-size: 0.75rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); border-radius: 20px; padding: 2px 12px; margin-bottom: 10px; }
-  .pub h3 { font-size: 1.08rem; margin-bottom: 6px; }
-  .pub h3 a { color: var(--text); text-decoration: none; }
-  .pub h3 a:hover { color: var(--accent); }
-  .pub .venue { color: var(--accent); font-size: 0.92rem; margin-bottom: 8px; }
-  .pub p.desc { color: var(--text-dim); font-size: 0.93rem; }
+  .pub { background: var(--white); border: 1px solid var(--line); border-left: 3px solid var(--gold); padding: 28px 30px; margin-bottom: 18px; box-shadow: var(--shadow); }
+  .pub .status {
+    display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 1.5px;
+    text-transform: uppercase; color: var(--gold-deep);
+    border: 1px solid var(--gold); padding: 3px 14px; margin-bottom: 12px;
+  }
+  .pub h3 { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; margin-bottom: 6px; }
+  .pub h3 a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--gold-pale); }
+  .pub h3 a:hover { color: var(--gold-deep); border-color: var(--gold); }
+  .pub .venue { color: var(--gold-deep); font-size: 0.9rem; font-weight: 500; margin-bottom: 10px; }
+  .pub p.desc { color: var(--ink-soft); font-size: 0.93rem; }
 
   /* ---------- SKILLS ---------- */
-  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
-  .skill-group h3 { font-size: 1rem; color: var(--accent); margin-bottom: 12px; }
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 26px; }
+  .skill-group h3 {
+    font-family: var(--serif); font-size: 1.1rem; font-weight: 600;
+    color: var(--ink); margin-bottom: 14px; padding-bottom: 8px;
+    border-bottom: 1px solid var(--gold-pale);
+  }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; }
   .tag {
-    background: var(--accent-soft); color: var(--text);
-    font-size: 0.84rem; padding: 5px 13px; border-radius: 20px; border: 1px solid transparent;
+    background: var(--white); color: var(--ink-soft);
+    font-size: 0.82rem; font-weight: 500; padding: 6px 15px;
+    border: 1px solid var(--line); border-radius: 2px;
   }
-  .tag:hover { border-color: var(--accent); }
+  .tag:hover { border-color: var(--gold); color: var(--gold-deep); }
 
   /* ---------- EDUCATION ---------- */
-  .edu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
-  .edu .deg { font-weight: 700; }
-  .edu .inst { color: var(--text-dim); font-size: 0.92rem; }
-  .edu .yrs { color: var(--accent); font-size: 0.85rem; font-weight: 600; }
+  .edu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 22px; }
+  .edu .deg { font-family: var(--serif); font-weight: 600; font-size: 1.1rem; }
+  .edu .inst { color: var(--ink-soft); font-size: 0.92rem; }
+  .edu .yrs { color: var(--gold-deep); font-size: 0.78rem; font-weight: 600; letter-spacing: 2px; margin-bottom: 6px; }
 
   /* ---------- FOOTER / CONTACT ---------- */
-  footer { padding: 64px 0 50px; border-top: 1px solid var(--border); text-align: center; }
-  footer h2 { font-size: 1.8rem; margin-bottom: 12px; }
-  footer p { color: var(--text-dim); max-width: 520px; margin: 0 auto 28px; }
-  footer .links { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-bottom: 40px; }
-  footer .fine { font-size: 0.8rem; color: var(--text-dim); opacity: 0.7; }
+  footer { background: var(--ink); color: var(--bg); padding: 80px 0 56px; text-align: center; }
+  footer .sec-eyebrow { color: var(--gold); }
+  footer h2 { font-family: var(--serif); font-size: 2.4rem; font-weight: 600; margin-bottom: 16px; }
+  footer p { color: #b8b0a3; max-width: 540px; margin: 0 auto 34px; }
+  footer .links { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-bottom: 48px; }
+  footer .btn-primary { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+  footer .btn-primary:hover { background: var(--bg); border-color: var(--bg); }
+  footer .btn-ghost { border-color: #4a443c; color: var(--bg); }
+  footer .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+  footer .fine { font-size: 0.78rem; color: #7a7368; letter-spacing: 1px; }
 
-  @media (max-width: 640px) {
+  @media (max-width: 760px) {
     nav ul { display: none; }
-    header.hero { padding: 60px 0 46px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .portrait-wrap { order: -1; }
+    .portrait, .portrait-fallback { width: 210px; height: 210px; }
+    header.hero { padding: 50px 0 46px; }
   }
 </style>
 </head>
@@ -154,10 +249,11 @@
   <div class="container">
     <a class="brand" href="#top">Melina <span>Asadi</span></a>
     <ul>
-      <li><a href="#impact">Impact</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#research">Research</a></li>
-      <li><a href="#skills">Skills</a></li>
+      <li><a href="#skills">Expertise</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -165,33 +261,54 @@
 
 <header class="hero" id="top">
   <div class="container">
-    <div class="eyebrow">Toronto, Canada</div>
-    <h1 class="name">Dr. Melina <span>Asadi</span></h1>
-    <div class="title-line">Pricing Scientist &middot; Revenue Optimization Consultant &middot; PhD, Decision Sciences</div>
-    <h2 class="pitch">I turn pricing theory into <em>production tools</em> that recover measurable margin.</h2>
-    <p class="lede">
-      From published research on platform pricing (HEC Montréal / GERAD) to deployed industrial
-      pricing engines — I build the models, the code, and the data infrastructure underneath them,
-      and I find the margin your spreadsheets are leaking.
-    </p>
-    <div class="links">
-      <a class="btn btn-primary" href="#contact">Work with me</a>
-      <a class="btn btn-ghost" href="https://linkedin.com/in/melinaasadi" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=mceT3-cAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-      <a class="btn btn-ghost" href="https://www.gerad.ca/en/people/melina-asadi" target="_blank" rel="noopener">GERAD</a>
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Toronto, Canada</div>
+        <h1 class="name">Dr. Melina <span>Asadi</span></h1>
+        <div class="title-line">Data Scientist &middot; Specialized in Pricing &amp; Revenue Management &middot; PhD, Decision Sciences</div>
+        <h2 class="pitch">I turn pricing theory into <em>production tools</em> that recover measurable margin.</h2>
+        <p class="lede">
+          From published research on platform pricing (HEC Montréal / GERAD) to deployed industrial
+          pricing engines — I build the models, the code, and the data infrastructure underneath them,
+          and I save margin by replaying real quotes through pricing simulations.
+        </p>
+        <div class="links">
+          <a class="btn btn-primary" href="#contact">Work with me</a>
+          <a class="btn btn-ghost" href="https://linkedin.com/in/melinaasadi" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=mceT3-cAAAAJ" target="_blank" rel="noopener">Scholar</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <img class="portrait" src="photo.jpg" alt="Dr. Melina Asadi"
+             onerror="this.outerHTML='<div class=&quot;portrait-fallback&quot;>MA</div>'">
+      </div>
     </div>
   </div>
 </header>
 
-<section id="impact">
+<section id="about">
   <div class="container">
+    <div class="sec-eyebrow">About</div>
+    <h2 class="section-title">About Me</h2>
+    <div class="about-text">
+      <p>Most companies set prices by gut feel, and gut feel leaks margin. <strong>I close that gap.</strong></p>
+      <p>Today I am a Data Scientist at AirWise Sales, a custom HVAC manufacturer in Hamilton, Ontario, working from Toronto. In my first year I built the company's end-to-end pricing engine, its quote simulations, a production scheduling optimizer, and the master-data foundation for an ERP migration.</p>
+      <p>The pricing theory came from my PhD in Decision Sciences at HEC Montréal and GERAD (2021–2026), with Prof. Georges Zaccour, on optimal menu pricing and freemium monetization for digital platforms, with two papers under review. The operations-research roots go back further: an M.Sc. in Industrial Engineering at the University of Tehran, healthcare reference pricing through game theory and stochastic optimization, and a B.Sc. at Alzahra University, after ranking in the top 0.02% of Iran's national entrance exam.</p>
+      <p><strong>One thread runs through all of it: I turn pricing theory into tools that ship.</strong></p>
+    </div>
+  </div>
+</section>
+
+<section id="impact" class="alt">
+  <div class="container">
+    <div class="sec-eyebrow">Results</div>
     <h2 class="section-title">Selected Impact</h2>
     <p class="section-sub">Numbers I can defend in any room — measured, simulated where stated, and verified where claimed.</p>
     <div class="impact-grid">
       <div class="card">
-        <div class="big">$40K / quote</div>
-        <h3>Margin leakage quantified</h3>
-        <p>Average under-recovered cost per quote, found by re-simulating historical quotes through a rebuilt pricing model — verified $18K (31%) on a single live purchase order.</p>
+        <div class="big">Five figures / unit</div>
+        <h3>Un-captured cost exposed</h3>
+        <p>Labour, landing, and indirect costs missed by legacy quoting — exposed by replaying historical quotes through a rebuilt cost model, validated to 0.1% at the BOM level against a real purchase order.</p>
       </div>
       <div class="card">
         <div class="big">8+ subsystems</div>
@@ -203,12 +320,83 @@
         <h3>Production scheduling optimizer</h3>
         <p>Job-shop MILP + CP-SAT model solving 100-job instances; identified fabrication as the plant's binding bottleneck.</p>
       </div>
+      <div class="card">
+        <div class="big">480+ hr / yr</div>
+        <h3>Engineering time returned</h3>
+        <p>Recurring lookups, fan selections, and BOM builds automated across the quoting workflow — time savings measured task-by-task in the company work log.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="experience">
+<section id="projects">
   <div class="container">
+    <div class="sec-eyebrow">Portfolio</div>
+    <h2 class="section-title">Selected Projects</h2>
+    <p class="section-sub">Six systems built end-to-end — modeled, coded, validated, and put in front of the business.</p>
+    <div class="proj-grid">
+
+      <div class="proj">
+        <h3 class="proj-name">End-to-End Pricing Engine</h3>
+        <div class="proj-co">AirWise Sales</div>
+        <div class="proj-role">Data Scientist · 2026</div>
+        <div class="case-row"><span class="case-label">Challenge</span><p>Every quote meant hand-searching the ERP and scattered spreadsheets; with only engineering able to price some subsystems, sales could never quote a unit alone.</p></div>
+        <div class="case-row"><span class="case-label">Built</span><p>A pricing engine linking ERP cost data through a Python query library to an Excel tool pricing eight-plus subsystems, recommending fans by duty point, and flagging variances.</p></div>
+        <div class="case-row impact"><span class="case-label">Impact</span><p>Over 480 hours a year recovered: sales now quotes any unit unaided, filters price in one click, and errors surface before the order.</p></div>
+      </div>
+
+      <div class="proj">
+        <h3 class="proj-name">Quote-Replay Margin Simulation</h3>
+        <div class="proj-co">AirWise Sales</div>
+        <div class="proj-role">Data Scientist · 2026</div>
+        <div class="case-row"><span class="case-label">Challenge</span><p>The quoting process predated the current cost model, so no one could tell whether historical sell prices had ever covered full cost, leaving under-recovery invisible.</p></div>
+        <div class="case-row"><span class="case-label">Built</span><p>A Python harness drives the live Excel pricing tool, replaying a corpus of 13 archived quotes spanning 28 units against the current cost model.</p></div>
+        <div class="case-row impact"><span class="case-label">Impact</span><p>It matched an archived purchase order's bill-of-materials total within 0.1%, then surfaced five-figure per-unit labour, landing, and indirect costs legacy quoting never loaded.</p></div>
+      </div>
+
+      <div class="proj">
+        <h3 class="proj-name">Job-Shop Scheduling Optimizer</h3>
+        <div class="proj-co">AirWise Sales</div>
+        <div class="proj-role">Data Scientist · 2026</div>
+        <div class="case-row"><span class="case-label">Challenge</span><p>Scheduling the fabrication floor ran on experience and reaction, with no quantitative way to test capacity or sequencing before committing the floor to it.</p></div>
+        <div class="case-row"><span class="case-label">Built</span><p>A job-shop scheduling optimizer pairing a mixed-integer program with a CP-SAT constraint model, in a clean three-module Python design: parameters, model, driver.</p></div>
+        <div class="case-row impact"><span class="case-label">Impact</span><p>Scales to 100-job instances against roughly 70 for a classic solver, pinpointing fabrication as the binding bottleneck for what-if capacity planning.</p></div>
+      </div>
+
+      <div class="proj">
+        <h3 class="proj-name">Part-Master Simplification</h3>
+        <div class="proj-co">AirWise Sales</div>
+        <div class="proj-role">Data Scientist · 2026</div>
+        <div class="case-row"><span class="case-label">Challenge</span><p>For over a year the same physical part lived under three to five names: purchasing ordered duplicates, engineering guessed between aliases, and BOMs were re-entered when names failed to match. Three prior attempts had failed.</p></div>
+        <div class="case-row"><span class="case-label">Built</span><p>An engineering-readable part-ID grammar across electrical, mechanical, coils, gas trains, copper fittings, dampers, and filters — refined through structured review and rolled out non-disruptively via the legacy ERP description field.</p></div>
+        <div class="case-row impact"><span class="case-label">Impact</span><p>1,920 fan and damper aliases collapsed into 1,382 collision-free part numbers — 538 fewer to maintain and quote, with about 60% of noisy records purged for one trusted part master.</p></div>
+      </div>
+
+      <div class="proj">
+        <h3 class="proj-name">ERP Master-Data Migration</h3>
+        <div class="proj-co">AirWise Sales</div>
+        <div class="proj-role">Data Scientist · 2026</div>
+        <div class="case-row"><span class="case-label">Challenge</span><p>A cloud-ERP go-live risked inheriting dirty legacy data — stale suppliers, duplicate parts, and orphan records — contaminating the new system from day one.</p></div>
+        <div class="case-row"><span class="case-label">Built</span><p>A migration bridge that generates ERP load templates from legacy tables for parts, BOMs, suppliers, and contacts, with purchase-order-activity filters and cleaning that catches identifier traps.</p></div>
+        <div class="case-row impact"><span class="case-label">Impact</span><p>More than 400 stale records excluded, leaving a curated master of 368 suppliers, 469 contacts, and 793 supplier-part links loaded with zero orphans.</p></div>
+      </div>
+
+      <div class="proj">
+        <h3 class="proj-name">Engineering BOM Digitalization</h3>
+        <div class="proj-co">AirWise Sales</div>
+        <div class="proj-role">Data Scientist · 2026</div>
+        <div class="case-row"><span class="case-label">Challenge</span><p>Electrical bills-of-materials were assembled by hand from a master parts file with no engineering ownership, and errors only surfaced on the shop floor.</p></div>
+        <div class="case-row"><span class="case-label">Built</span><p>An engineering-owned template with 84 predefined component slots, per-slot manufacturer dropdowns drawn from 18 normalized catalog sheets, and a 40-field unit-spec sheet that auto-filters valid parts.</p></div>
+        <div class="case-row impact"><span class="case-label">Impact</span><p>Per-unit specification fell from over an hour to roughly five minutes — about a 90% reduction — with errors caught at the template, not the floor.</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="alt">
+  <div class="container">
+    <div class="sec-eyebrow">Career</div>
     <h2 class="section-title">Experience</h2>
     <p class="section-sub">Theory first, then deployment — each role built on the last.</p>
     <div class="timeline">
@@ -218,11 +406,9 @@
         <h3>Data Scientist</h3>
         <div class="where">AirWise Sales — custom HVAC manufacturer, Hamilton ON</div>
         <ul>
-          <li>Architected the company's <strong>pricing platform</strong>: ERP cost data → Python/SQLite libraries → modular quoting tool.</li>
-          <li>Built a <strong>quote-replay simulation harness</strong> exposing systematic cost under-recovery on legacy quotes.</li>
-          <li>Modeled fabrication labour via <strong>regression on process-step data</strong>, wired into quoting.</li>
-          <li>Designed <strong>smart part-numbering grammars</strong> across 1,000+ SKUs with zero ID collisions — the master-data foundation for ERP migration.</li>
-          <li>Led the data side of an <strong>ERP migration to Epicor Kinetic</strong>: parts, suppliers, contacts, BOMs.</li>
+          <li>Company-wide mandate spanning <strong>pricing, optimization, and ERP master data</strong> — the full build-out is in <a href="#projects" style="color:var(--gold-deep)">Selected Projects</a>.</li>
+          <li>Work daily with <strong>engineering, estimation, and detailing teams</strong> to turn shop-floor data into pricing decisions.</li>
+          <li>Modeled fabrication labour via <strong>regression on process-step data</strong>, wired into live quoting.</li>
         </ul>
       </div>
 
@@ -254,8 +440,17 @@
 
 <section id="research">
   <div class="container">
+    <div class="sec-eyebrow">Scholarship</div>
     <h2 class="section-title">Research</h2>
     <p class="section-sub">Platform pricing, revenue management, and customer behavior in operations.</p>
+    <div class="tags" style="margin-bottom: 30px;">
+      <span class="tag">Menu Pricing</span>
+      <span class="tag">Freemium Monetization</span>
+      <span class="tag">Dynamic Pricing</span>
+      <span class="tag">Real-Time Pricing</span>
+      <span class="tag">Two-Sided Platforms</span>
+      <span class="tag">Customer Lifetime Value</span>
+    </div>
 
     <div class="pub">
       <div class="status">Under review · R1 submitted</div>
@@ -280,33 +475,45 @@
   </div>
 </section>
 
-<section id="skills">
+<section id="skills" class="alt">
   <div class="container">
-    <h2 class="section-title">Skills</h2>
+    <div class="sec-eyebrow">Capabilities</div>
+    <h2 class="section-title">Expertise</h2>
     <p class="section-sub">The full stack of a pricing scientist: theory, solvers, code, and industrial data.</p>
     <div class="skills-grid">
       <div class="skill-group">
         <h3>Pricing &amp; Revenue Management</h3>
         <div class="tags">
           <span class="tag">Menu pricing</span><span class="tag">Two-part tariffs</span>
-          <span class="tag">Dynamic pricing</span><span class="tag">Segmentation</span>
+          <span class="tag">Dynamic pricing</span><span class="tag">Real-time pricing</span>
+          <span class="tag">Segmentation</span><span class="tag">Demand forecasting</span>
           <span class="tag">Freemium / LTV</span><span class="tag">Quote simulation</span>
         </div>
       </div>
       <div class="skill-group">
-        <h3>Optimization</h3>
+        <h3>Optimization &amp; Solvers</h3>
         <div class="tags">
           <span class="tag">MILP</span><span class="tag">CP-SAT</span>
           <span class="tag">Nonlinear &amp; stochastic</span><span class="tag">Game theory</span>
           <span class="tag">CPLEX</span><span class="tag">Gurobi</span><span class="tag">OR-Tools</span>
+          <span class="tag">AMPL</span><span class="tag">GAMS</span>
         </div>
       </div>
       <div class="skill-group">
-        <h3>Data &amp; ML</h3>
+        <h3>Data &amp; Machine Learning</h3>
         <div class="tags">
           <span class="tag">Python</span><span class="tag">pandas</span><span class="tag">scikit-learn</span>
-          <span class="tag">R</span><span class="tag">SQL / SQLite</span><span class="tag">TensorFlow</span>
-          <span class="tag">Monte Carlo</span><span class="tag">Excel automation</span>
+          <span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">Reinforcement learning</span>
+          <span class="tag">R</span><span class="tag">MATLAB</span><span class="tag">SQL / SQLite</span>
+          <span class="tag">Monte Carlo</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Tools &amp; Platforms</h3>
+        <div class="tags">
+          <span class="tag">Git</span><span class="tag">Jupyter</span><span class="tag">Docker</span>
+          <span class="tag">LaTeX</span><span class="tag">Tableau</span><span class="tag">Linux</span>
+          <span class="tag">Excel automation (xlwings)</span>
         </div>
       </div>
       <div class="skill-group">
@@ -323,6 +530,7 @@
 
 <section id="education">
   <div class="container">
+    <div class="sec-eyebrow">Credentials</div>
     <h2 class="section-title">Education</h2>
     <div class="edu-grid">
       <div class="card edu">
@@ -346,15 +554,16 @@
 
 <footer id="contact">
   <div class="container">
+    <div class="sec-eyebrow">Contact</div>
     <h2>Let's talk pricing.</h2>
     <p>If your prices were set by history, gut feel, or a spreadsheet nobody fully trusts — there is margin on the table. I find it.</p>
     <div class="links">
-      <a class="btn btn-primary" href="mailto:melinaasadi21@gmail.com">melinaasadi21@gmail.com</a>
+      <a class="btn btn-primary" href="mailto:melinaasadi21@gmail.com">Email me</a>
       <a class="btn btn-ghost" href="https://linkedin.com/in/melinaasadi" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=mceT3-cAAAAJ" target="_blank" rel="noopener">Scholar</a>
-      <a class="btn btn-ghost" href="https://github.com/melinasadi" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-ghost" href="https://github.com/melinaasadi" target="_blank" rel="noopener">GitHub</a>
     </div>
-    <div class="fine">© 2026 Melina Asadi · Toronto, ON</div>
+    <div class="fine">© 2026 MELINA ASADI &middot; TORONTO, ON</div>
   </div>
 </footer>
 
